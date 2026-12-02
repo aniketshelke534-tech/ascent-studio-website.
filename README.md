@@ -66,3 +66,15 @@ Tips
 ## Prompt for future edits
 
 "Please edit this existing Ascent Studio static website without changing its five-page structure, light white / deep-teal / orange visual identity, responsive layout, relative links or GitHub Pages compatibility. Keep it plain HTML, CSS and JavaScript with no paid services or build tools. Do not invent client names, testimonials, awards, statistics or contact details. Ask before changing brand facts. Return complete updated files and explain exactly where each file belongs."
+
+## Adding your own work (v3)
+
+Put images in these folders. Use the exact names listed in each folder's `README.txt`. Size about 1200 x 900 px, `.jpg`, under 300 KB. Any image that is missing is skipped automatically, so you can add them a few at a time.
+
+| Folder | Where it appears |
+|---|---|
+| `assets/img/hero/` | Home page top (hero-1, hero-2, hero-3). Replaces the sample card |
+| `assets/img/services/` | Services page, 3 images under each service |
+| `assets/img/portfolio/` | Our Work page, up to 4 per category. Concept tiles hide automatically |
+| `assets/img/about/` | About page photo (studio.jpg) |
+| `assets/img/logo.png` | Logo (header and footer) |
