@@ -1,35 +1,68 @@
-# Ascent Studio Website
+# Ascent Studio — Website
 
-A responsive, multi-page static website for Ascent Studio, built with HTML, CSS and vanilla JavaScript. Designed for free deployment on GitHub Pages.
+A five-page, responsive website for a professional multi-industry creative design studio. Built with plain HTML, CSS and JavaScript — no framework, no build step, no paid service. It works when you open `index.html` locally and on GitHub Pages.
 
-## Pages
-- `index.html` — Home
-- `about.html` — About Ascent Studio
-- `services.html` — Services
-- `work.html` — Portfolio / selected work
-- `contact.html` — Contact details and enquiry form
+Tagline: **Crafting Growth. Elevating Brands.**
 
-## Portfolio assets
-The supplied Ascent Studio portfolio is included in `assets/portfolio/`:
-- `ascent-studio-portfolio.pdf` — original portfolio PDF
-- `ascent-portfolio.jpg` — high-resolution page preview used on the Our Work page
+## Files
 
-## Preview locally
-Open `index.html` in a browser. For best results, use a local static server or VS Code Live Server.
+```
+index.html          Home
+about.html          About the studio
+services.html       Services
+work.html           Our Work (concept layouts)
+contact.html        Contact + enquiry form
+assets/
+  css/style.css     All styling. Colours are at the top (:root)
+  js/script.js      Menu, scroll animations, form
+  img/logo.png      YOUR LOGO (add this file — see below)
+  favicon.svg       Browser tab icon
+.nojekyll           Optional GitHub Pages helper
+```
 
-## Deploy on GitHub Pages
-1. Create a GitHub repository named `ascent-studio-website`.
-2. Upload all files and folders in this project (not the outer ZIP folder).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish the site. The URL will look like `https://YOUR-USERNAME.github.io/ascent-studio-website/`.
+## Add your logo
 
-## Before publishing
-- Review all page copy and contact details.
-- Replace any remaining concept artwork or placeholder claims with verified studio work.
-- Test navigation and contact links on desktop and mobile.
-- The contact page uses email-based enquiry handling; it does not require a paid backend.
+Save your logo as `logo.png` inside `assets/img/`. The site shows it automatically in the header and footer of all five pages. Until the file is there, the text mark "A+S ASCENT STUDIO" is shown instead. Tips: a transparent PNG about 400–600 px wide and under 200 KB works best. The footer places the logo on a small white badge so it stays readable on deep teal.
 
+## Easy edits
 
-Brand asset: `assets/brand/ascent-studio-logo.webp` (original transparent logo supplied by the studio). The logo is used in the header and footer across all five pages.
+| I want to… | Edit… |
+|---|---|
+| Change colours | `:root { ... }` at the top of `assets/css/style.css` |
+| Change the email address | Search `ascentstudio14@gmail.com` in all pages and `assets/js/script.js` |
+| Change the Instagram link | Search `ascentstudio_14` in all five HTML files |
+| Edit the menu or footer | `<header>` and `<footer>` are repeated in each HTML file — change all five |
+| Edit the industries list | The `<ul class="segments">` on `index.html` and `about.html`, and the "Your industry" list in `contact.html` |
+| Edit service details | `services.html` (one `<article class="service-detail">` per service) |
+| Turn off a scroll animation | Remove its selector from `revealSelectors` in `assets/js/script.js` |
+
+## Our Work page
+
+The tiles on the home and work pages are **concept layouts**, clearly labelled "Concept". They are not client projects. When you have approved projects, put images in `assets/img/` and use the commented template inside `work.html`. Only publish client work you have permission to show. Do not add testimonials, client names, awards or statistics you cannot prove.
+
+## Contact form
+
+The form checks the fields, then opens the visitor's email app with the enquiry filled in. Nothing is stored on a server. If the email app does not open, the page offers a "copy the enquiry" button.
+
+## Publish on GitHub Pages (free)
+
+1. Sign in at github.com and click **New repository**. Name it, for example, `ascent-studio-website`. Choose **Public**, then **Create repository**.
+2. Unzip the download into a new folder. You should see `index.html` directly inside it, next to the `assets` folder.
+3. In your new repository click **Add file → Upload files**. Open the unzipped folder, select everything inside it (`index.html`, the other four pages and the `assets` folder), and drag it into GitHub. Do not upload the ZIP itself.
+4. Click **Commit changes**. Check that `index.html` is listed at the top level of the repository, not inside another folder.
+5. Open **Settings → Pages**. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+6. Choose branch **main** and folder **/ (root)**, then click **Save**.
+7. Wait 1–3 minutes and refresh the Pages screen. Your address appears at the top:
+   `https://YOUR-USERNAME.github.io/ascent-studio-website/`
+8. Open it and click through all five pages.
+
+To update later, upload changed files with the same names and folders and commit. The site refreshes automatically.
+
+Tips
+- File names are case-sensitive on GitHub. Keep them lowercase, and name the logo exactly `logo.png`.
+- `.nojekyll` is optional here. Hidden files may not appear in your file window; the site works without it.
+- A custom domain is optional and can be added later in **Settings → Pages → Custom domain**.
+
+## Prompt for future edits
+
+"Please edit this existing Ascent Studio static website without changing its five-page structure, light white / deep-teal / orange visual identity, responsive layout, relative links or GitHub Pages compatibility. Keep it plain HTML, CSS and JavaScript with no paid services or build tools. Do not invent client names, testimonials, awards, statistics or contact details. Ask before changing brand facts. Return complete updated files and explain exactly where each file belongs."
