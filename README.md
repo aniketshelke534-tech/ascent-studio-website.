@@ -78,3 +78,7 @@ Put images in these folders. Use the exact names listed in each folder's `README
 | `assets/img/portfolio/` | Our Work page, up to 4 per category. Concept tiles hide automatically |
 | `assets/img/about/` | About page photo (studio.jpg) |
 | `assets/img/logo.png` | Logo (header and footer) |
+
+## Portfolio page
+
+`portfolio.html` shows your portfolio PDF page by page (images in `assets/img/portfolio-pdf/`) and offers `assets/Ascent-Studio-Portfolio.pdf` for download. To update it, send the new PDF and the page images are regenerated.
